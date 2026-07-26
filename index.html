@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>海南德图国际贸易有限公司</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+            background-color: #f5f7fa;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .navbar {
+            background: linear-gradient(135deg, #0a2f6c 0%, #1a4f8e 100%);
+            padding: 0 32px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 20px rgba(10, 47, 108, 0.25);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 20px;
+            font-weight: 900;
+            color: #ffffff;
+            letter-spacing: 1.5px;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            user-select: none;
+            white-space: nowrap;
+        }
+        .brand .logo-img {
+            height: 36px;
+            width: 36px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            flex-shrink: 0;
+            display: block;
+        }
+        .contact-btn {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(6px);
+            border: 1.5px solid rgba(255, 255, 255, 0.35);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 600;
+            padding: 8px 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        .contact-btn:hover {
+            background: #ffffff;
+            color: #0a2f6c;
+            border-color: #ffffff;
+            transform: translateY(-2px) scale(1.03);
+            box-shadow: 0 12px 32px rgba(10, 47, 108, 0.35);
+        }
+        .contact-btn:active {
+            transform: scale(0.96);
+            box-shadow: 0 4px 12px rgba(10, 47, 108, 0.2);
+        }
+        .hero {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 32px;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            gap: 40px;
+        }
+        .hero-text {
+            flex: 1;
+            text-align: left;
+        }
+        .hero-text h1 {
+            font-size: 38px;
+            font-weight: 800;
+            color: #0a2f6c;
+            margin-bottom: 16px;
+            letter-spacing: 1.5px;
+            line-height: 1.2;
+        }
+        .hero-text p {
+            font-size: 18px;
+            color: #4a5a72;
+            line-height: 1.7;
+            margin-bottom: 24px;
+            max-width: 520px;
+        }
+        .hero-text .badge {
+            display: inline-block;
+            background: #eef3fc;
+            color: #0a2f6c;
+            padding: 8px 24px;
+            border-radius: 40px;
+            font-size: 15px;
+            font-weight: 600;
+            border: 1px solid rgba(10, 47, 108, 0.12);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        }
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero-image img {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            border-radius: 50%;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+            display: block;
+            object-fit: cover;
+        }
+        @media (max-width: 992px) {
+            .hero {
+                flex-direction: column;
+                padding: 30px 20px;
+                gap: 30px;
+                text-align: center;
+            }
+            .hero-text {
+                text-align: center;
+            }
+            .hero-text p {
+                max-width: 100%;
+            }
+            .hero-text h1 {
+                font-size: 32px;
+            }
+            .hero-image img {
+                max-width: 100%;
+                border-radius: 50%;
+            }
+        }
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 0 16px;
+                height: 56px;
+            }
+            .brand {
+                font-size: 16px;
+                gap: 10px;
+                max-width: 55%;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+            .brand .logo-img {
+                height: 30px;
+                width: 30px;
+            }
+            .contact-btn {
+                font-size: 13px;
+                padding: 6px 16px;
+                border-width: 1.5px;
+            }
+            .hero-text h1 {
+                font-size: 26px;
+            }
+            .hero-text p {
+                font-size: 16px;
+            }
+            .hero-text .badge {
+                font-size: 14px;
+                padding: 6px 18px;
+            }
+            .hero-image img {
+                border-radius: 50%;
+            }
+        }
+        @media (max-width: 480px) {
+            .navbar {
+                padding: 0 12px;
+                height: 50px;
+            }
+            .brand {
+                font-size: 14px;
+                gap: 8px;
+                max-width: 50%;
+            }
+            .brand .logo-img {
+                height: 26px;
+                width: 26px;
+            }
+            .contact-btn {
+                font-size: 12px;
+                padding: 5px 12px;
+                border-radius: 30px;
+            }
+            .hero {
+                padding: 20px 12px;
+                gap: 20px;
+            }
+            .hero-text h1 {
+                font-size: 22px;
+            }
+            .hero-text p {
+                font-size: 14px;
+            }
+            .hero-text .badge {
+                font-size: 12px;
+                padding: 4px 14px;
+            }
+            .hero-image img {
+                border-radius: 50%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <img src="logo.png" alt="公司Logo" class="logo-img">
+            海南德图国际贸易有限公司
+        </div>
+        <button class="contact-btn" id="contactBtn">联系</button>
+    </header>
+    <section class="hero">
+        <div class="hero-text">
+            <h1>诚信 · 专业 · 高效</h1>
+            <p>
+                海南德图国际贸易有限公司致力于为全球客户提供优质的产品与卓越的服务。
+                我们专注于凤爪行业，带来优质的凤爪。
+            </p>
+            <div class="badge">自贸港 · 新机遇</div>
+        </div>
+        <div class="hero-image">
+            <img src="image.png" alt="凤爪展示">
+        </div>
+    </section>
+    <script>
+        document.getElementById('contactBtn').addEventListener('click', function() {
+            alert('电话：13682316198');
+        });
+    </script>
+</body>
+</html>
