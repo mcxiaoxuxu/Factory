@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>海南德图国际贸易有限公司</title>
+    <!-- 浏览器标签页图标 -->
     <link rel="icon" href="logo.png" type="image/png">
     <style>
         * {
@@ -132,6 +133,8 @@
             display: block;
             object-fit: cover;
         }
+
+        /* 平板及以下：改为纵向排列，文字居中 */
         @media (max-width: 992px) {
             .hero {
                 flex-direction: column;
@@ -153,6 +156,8 @@
                 border-radius: 50%;
             }
         }
+
+        /* 手机端（宽度≤768px） */
         @media (max-width: 768px) {
             .navbar {
                 padding: 0 16px;
@@ -180,15 +185,20 @@
             }
             .hero-text p {
                 font-size: 16px;
+                line-height: 1.6;
             }
             .hero-text .badge {
                 font-size: 14px;
                 padding: 6px 18px;
             }
+            /* 图片最大宽度设为 70%，避免比标题大 */
             .hero-image img {
+                max-width: 70%;
                 border-radius: 50%;
             }
         }
+
+        /* 小屏手机（宽度≤480px） */
         @media (max-width: 480px) {
             .navbar {
                 padding: 0 12px;
@@ -214,15 +224,20 @@
             }
             .hero-text h1 {
                 font-size: 22px;
+                margin-bottom: 12px;
             }
             .hero-text p {
-                font-size: 14px;
+                font-size: 15px;
+                line-height: 1.5;
+                margin-bottom: 18px;
             }
             .hero-text .badge {
                 font-size: 12px;
                 padding: 4px 14px;
             }
+            /* 进一步缩小图片，确保不超过标题宽度 */
             .hero-image img {
+                max-width: 60%;
                 border-radius: 50%;
             }
         }
